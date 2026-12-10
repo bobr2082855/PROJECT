@@ -18,6 +18,10 @@ namespace PROJECT
         public Form1()
         {
             InitializeComponent();
+            if (!string.IsNullOrEmpty(LoginForm.CurrentUser) && LoginForm.CurrentUser != "ADMIN")
+            {
+                txtAuthor.Text = LoginForm.CurrentUser;
+            }
         }
         private string reviewsFile = "reviews.json";
 
