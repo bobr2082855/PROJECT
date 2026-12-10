@@ -38,7 +38,7 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(328, 130);
+            this.label1.Location = new System.Drawing.Point(25, 24);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(253, 20);
             this.label1.TabIndex = 0;
@@ -46,14 +46,14 @@
             // 
             // txtLogin
             // 
-            this.txtLogin.Location = new System.Drawing.Point(332, 182);
+            this.txtLogin.Location = new System.Drawing.Point(29, 76);
             this.txtLogin.Name = "txtLogin";
             this.txtLogin.Size = new System.Drawing.Size(237, 26);
             this.txtLogin.TabIndex = 1;
             // 
             // txtPassword
             // 
-            this.txtPassword.Location = new System.Drawing.Point(332, 255);
+            this.txtPassword.Location = new System.Drawing.Point(29, 149);
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
             this.txtPassword.Size = new System.Drawing.Size(237, 26);
@@ -62,7 +62,7 @@
             // 
             // btnLogin
             // 
-            this.btnLogin.Location = new System.Drawing.Point(376, 301);
+            this.btnLogin.Location = new System.Drawing.Point(73, 195);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(130, 58);
             this.btnLogin.TabIndex = 3;
@@ -73,7 +73,7 @@
             // labelPasswordHint
             // 
             this.labelPasswordHint.AutoSize = true;
-            this.labelPasswordHint.Location = new System.Drawing.Point(328, 232);
+            this.labelPasswordHint.Location = new System.Drawing.Point(25, 126);
             this.labelPasswordHint.Name = "labelPasswordHint";
             this.labelPasswordHint.Size = new System.Drawing.Size(135, 20);
             this.labelPasswordHint.TabIndex = 4;
@@ -84,13 +84,16 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1099, 609);
+            this.ClientSize = new System.Drawing.Size(298, 270);
             this.Controls.Add(this.labelPasswordHint);
             this.Controls.Add(this.btnLogin);
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.txtLogin);
             this.Controls.Add(this.label1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "LoginForm";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "LoginForm";
             this.ResumeLayout(false);
             this.PerformLayout();

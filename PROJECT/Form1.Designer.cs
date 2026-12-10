@@ -34,14 +34,18 @@
             this.cmbCategory = new System.Windows.Forms.ComboBox();
             this.txtReviewText = new System.Windows.Forms.TextBox();
             this.numRating = new System.Windows.Forms.NumericUpDown();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.label4 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.numRating)).BeginInit();
             this.SuspendLayout();
             // 
             // btnSubmit
             // 
-            this.btnSubmit.Location = new System.Drawing.Point(132, 518);
+            this.btnSubmit.Location = new System.Drawing.Point(12, 375);
             this.btnSubmit.Name = "btnSubmit";
-            this.btnSubmit.Size = new System.Drawing.Size(228, 49);
+            this.btnSubmit.Size = new System.Drawing.Size(616, 49);
             this.btnSubmit.TabIndex = 0;
             this.btnSubmit.Text = "Отправить отзыв";
             this.btnSubmit.UseVisualStyleBackColor = true;
@@ -49,16 +53,16 @@
             // 
             // txtAuthor
             // 
-            this.txtAuthor.Location = new System.Drawing.Point(132, 233);
+            this.txtAuthor.Location = new System.Drawing.Point(12, 72);
             this.txtAuthor.Name = "txtAuthor";
-            this.txtAuthor.Size = new System.Drawing.Size(100, 26);
+            this.txtAuthor.Size = new System.Drawing.Size(488, 26);
             this.txtAuthor.TabIndex = 1;
             // 
             // dtpDate
             // 
-            this.dtpDate.Location = new System.Drawing.Point(132, 173);
+            this.dtpDate.Location = new System.Drawing.Point(12, 12);
             this.dtpDate.Name = "dtpDate";
-            this.dtpDate.Size = new System.Drawing.Size(174, 26);
+            this.dtpDate.Size = new System.Drawing.Size(562, 26);
             this.dtpDate.TabIndex = 2;
             // 
             // cmbCategory
@@ -69,29 +73,29 @@
             "Качество товара",
             "Скорость работы",
             "ИТ-поддержка"});
-            this.cmbCategory.Location = new System.Drawing.Point(132, 292);
+            this.cmbCategory.Location = new System.Drawing.Point(12, 128);
             this.cmbCategory.Name = "cmbCategory";
-            this.cmbCategory.Size = new System.Drawing.Size(121, 28);
+            this.cmbCategory.Size = new System.Drawing.Size(509, 28);
             this.cmbCategory.TabIndex = 3;
             // 
             // txtReviewText
             // 
-            this.txtReviewText.Location = new System.Drawing.Point(132, 373);
+            this.txtReviewText.Location = new System.Drawing.Point(12, 250);
             this.txtReviewText.Multiline = true;
             this.txtReviewText.Name = "txtReviewText";
-            this.txtReviewText.Size = new System.Drawing.Size(212, 119);
+            this.txtReviewText.Size = new System.Drawing.Size(600, 119);
             this.txtReviewText.TabIndex = 4;
             // 
             // numRating
             // 
-            this.numRating.Location = new System.Drawing.Point(133, 332);
+            this.numRating.Location = new System.Drawing.Point(12, 189);
             this.numRating.Maximum = new decimal(new int[] {
             5,
             0,
             0,
             0});
             this.numRating.Name = "numRating";
-            this.numRating.Size = new System.Drawing.Size(120, 26);
+            this.numRating.Size = new System.Drawing.Size(508, 26);
             this.numRating.TabIndex = 5;
             this.numRating.Value = new decimal(new int[] {
             3,
@@ -99,18 +103,62 @@
             0,
             0});
             // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(12, 49);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(119, 20);
+            this.label1.TabIndex = 6;
+            this.label1.Text = "Автор отзыва:";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(12, 105);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(152, 20);
+            this.label2.TabIndex = 7;
+            this.label2.Text = "Категория отзыва:";
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(12, 166);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(69, 20);
+            this.label3.TabIndex = 8;
+            this.label3.Text = "Оценка:";
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Location = new System.Drawing.Point(12, 227);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(62, 20);
+            this.label4.TabIndex = 9;
+            this.label4.Text = "Отзыв:";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1291, 798);
+            this.ClientSize = new System.Drawing.Size(650, 462);
+            this.Controls.Add(this.label4);
+            this.Controls.Add(this.label3);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.numRating);
             this.Controls.Add(this.txtReviewText);
             this.Controls.Add(this.cmbCategory);
             this.Controls.Add(this.dtpDate);
             this.Controls.Add(this.txtAuthor);
             this.Controls.Add(this.btnSubmit);
+            this.ForeColor = System.Drawing.Color.Black;
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.MaximizeBox = false;
             this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)(this.numRating)).EndInit();
             this.ResumeLayout(false);
@@ -126,6 +174,10 @@
         private System.Windows.Forms.ComboBox cmbCategory;
         private System.Windows.Forms.TextBox txtReviewText;
         private System.Windows.Forms.NumericUpDown numRating;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
     }
 }
 
