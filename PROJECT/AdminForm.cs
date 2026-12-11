@@ -25,6 +25,7 @@ namespace PROJECT
             cmbFilterRating.SelectedIndex = 0;
 
             LoadData();
+            this.FormClosed += (s, args) => Application.Exit();
         }
 
         private void LoadData()

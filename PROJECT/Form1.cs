@@ -22,6 +22,7 @@ namespace PROJECT
             {
                 txtAuthor.Text = LoginForm.CurrentUser;
             }
+            this.FormClosed += (s, args) => Application.Exit();
         }
         private string reviewsFile = "reviews.json";
 
@@ -86,6 +87,6 @@ namespace PROJECT
             numRating.Value = 3;
             dtpDate.Value = DateTime.Now;
         }
-
+        
     }
 }
