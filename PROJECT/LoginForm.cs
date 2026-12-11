@@ -44,7 +44,7 @@ namespace PROJECT
                 else
                 {
                     CurrentUser = login;
-                    MessageBox.Show($"Здраствуйте, {login}!");
+                    MessageBox.Show($"Здравствуйте, {login}!");
                     Form1 mainForm = new Form1();
                     mainForm.Show();
                     this.Hide();

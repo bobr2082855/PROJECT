@@ -38,12 +38,15 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
+            this.txtContact = new System.Windows.Forms.TextBox();
+            this.btnLogout = new System.Windows.Forms.Button();
+            this.label5 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.numRating)).BeginInit();
             this.SuspendLayout();
             // 
             // btnSubmit
             // 
-            this.btnSubmit.Location = new System.Drawing.Point(12, 375);
+            this.btnSubmit.Location = new System.Drawing.Point(12, 431);
             this.btnSubmit.Name = "btnSubmit";
             this.btnSubmit.Size = new System.Drawing.Size(616, 49);
             this.btnSubmit.TabIndex = 0;
@@ -55,7 +58,7 @@
             // 
             this.txtAuthor.Location = new System.Drawing.Point(12, 72);
             this.txtAuthor.Name = "txtAuthor";
-            this.txtAuthor.Size = new System.Drawing.Size(488, 26);
+            this.txtAuthor.Size = new System.Drawing.Size(562, 26);
             this.txtAuthor.TabIndex = 1;
             // 
             // dtpDate
@@ -64,23 +67,26 @@
             this.dtpDate.Name = "dtpDate";
             this.dtpDate.Size = new System.Drawing.Size(562, 26);
             this.dtpDate.TabIndex = 2;
+            this.dtpDate.Value = new System.DateTime(2026, 12, 12, 2, 0, 54, 0);
             // 
             // cmbCategory
             // 
+            this.cmbCategory.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbCategory.FormattingEnabled = true;
             this.cmbCategory.Items.AddRange(new object[] {
             "Сервис",
             "Качество товара",
             "Скорость работы",
-            "ИТ-поддержка"});
+            "ИТ-поддержка",
+            "Другое"});
             this.cmbCategory.Location = new System.Drawing.Point(12, 128);
             this.cmbCategory.Name = "cmbCategory";
-            this.cmbCategory.Size = new System.Drawing.Size(509, 28);
+            this.cmbCategory.Size = new System.Drawing.Size(562, 28);
             this.cmbCategory.TabIndex = 3;
             // 
             // txtReviewText
             // 
-            this.txtReviewText.Location = new System.Drawing.Point(12, 250);
+            this.txtReviewText.Location = new System.Drawing.Point(12, 306);
             this.txtReviewText.Multiline = true;
             this.txtReviewText.Name = "txtReviewText";
             this.txtReviewText.Size = new System.Drawing.Size(600, 119);
@@ -95,7 +101,7 @@
             0,
             0});
             this.numRating.Name = "numRating";
-            this.numRating.Size = new System.Drawing.Size(508, 26);
+            this.numRating.Size = new System.Drawing.Size(562, 26);
             this.numRating.TabIndex = 5;
             this.numRating.Value = new decimal(new int[] {
             3,
@@ -133,17 +139,46 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(12, 227);
+            this.label4.Location = new System.Drawing.Point(12, 283);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(62, 20);
             this.label4.TabIndex = 9;
             this.label4.Text = "Отзыв:";
             // 
+            // txtContact
+            // 
+            this.txtContact.Location = new System.Drawing.Point(12, 254);
+            this.txtContact.Name = "txtContact";
+            this.txtContact.Size = new System.Drawing.Size(562, 26);
+            this.txtContact.TabIndex = 10;
+            // 
+            // btnLogout
+            // 
+            this.btnLogout.Location = new System.Drawing.Point(540, 545);
+            this.btnLogout.Name = "btnLogout";
+            this.btnLogout.Size = new System.Drawing.Size(84, 43);
+            this.btnLogout.TabIndex = 11;
+            this.btnLogout.Text = "Logout";
+            this.btnLogout.UseVisualStyleBackColor = true;
+            this.btnLogout.Click += new System.EventHandler(this.btnLogout_Click);
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Location = new System.Drawing.Point(12, 231);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(201, 20);
+            this.label5.TabIndex = 12;
+            this.label5.Text = "Контактная информация";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(650, 462);
+            this.ClientSize = new System.Drawing.Size(636, 600);
+            this.Controls.Add(this.label5);
+            this.Controls.Add(this.btnLogout);
+            this.Controls.Add(this.txtContact);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
@@ -178,6 +213,9 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.TextBox txtContact;
+        private System.Windows.Forms.Button btnLogout;
+        private System.Windows.Forms.Label label5;
     }
 }
 

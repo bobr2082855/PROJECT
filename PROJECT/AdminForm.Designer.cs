@@ -86,7 +86,7 @@
             this.btnRefresh.Name = "btnRefresh";
             this.btnRefresh.Size = new System.Drawing.Size(371, 47);
             this.btnRefresh.TabIndex = 3;
-            this.btnRefresh.Text = "Обновить";
+            this.btnRefresh.Text = "Сбросить фильтры";
             this.btnRefresh.UseVisualStyleBackColor = true;
             this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
             // 

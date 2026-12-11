@@ -10,6 +10,7 @@ using System.Windows.Forms;
 using System.IO;
 using System.Text.Json;
 using System.CodeDom;
+using System.Collections.Specialized;
 
 namespace PROJECT
 {
@@ -27,6 +28,7 @@ namespace PROJECT
             LoadData();
             this.FormClosed += (s, args) => Application.Exit();
         }
+
 
         private void LoadData()
         {
@@ -65,7 +67,7 @@ namespace PROJECT
         {
             if (allReviews.Count == 0)
             {
-                lblAverageAll.Text = "Средняя оценккка: нет данных";
+                lblAverageAll.Text = "Средняя оценка: нет данных";
                 lblAverageByCategory.Text = "";
                 return;
             }

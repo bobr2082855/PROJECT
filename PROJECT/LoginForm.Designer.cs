@@ -40,9 +40,9 @@
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(25, 24);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(253, 20);
+            this.label1.Size = new System.Drawing.Size(153, 20);
             this.label1.TabIndex = 0;
-            this.label1.Text = "Введите ваш логин(или имя ^-^)";
+            this.label1.Text = "Введите ваше имя";
             // 
             // txtLogin
             // 
@@ -62,7 +62,7 @@
             // 
             // btnLogin
             // 
-            this.btnLogin.Location = new System.Drawing.Point(73, 195);
+            this.btnLogin.Location = new System.Drawing.Point(78, 200);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(130, 58);
             this.btnLogin.TabIndex = 3;

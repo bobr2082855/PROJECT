@@ -13,5 +13,7 @@ namespace PROJECT
         public string Category { get; set; }
         public string Text { get; set; }
         public int Rating { get; set; }
+        public string Contact { get; set; }
+
     }
 }

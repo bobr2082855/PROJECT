@@ -23,7 +23,9 @@ namespace PROJECT
                 txtAuthor.Text = LoginForm.CurrentUser;
             }
             this.FormClosed += (s, args) => Application.Exit();
+            dtpDate.Enabled = false;
         }
+
         private string reviewsFile = "reviews.json";
 
         private void btnSubmit_Click(object sender, EventArgs e)
@@ -51,7 +53,8 @@ namespace PROJECT
                 Date = dtpDate.Value,
                 Category = cmbCategory.SelectedItem.ToString(),
                 Text = txtReviewText.Text.Trim(),
-                Rating = (int)numRating.Value
+                Rating = (int)numRating.Value,
+                Contact = txtContact.Text.Trim()
             };
             SaveReview(review);
             MessageBox.Show("Отзыв сохранён.");
@@ -81,12 +84,22 @@ namespace PROJECT
 
         private void ClearForm()
         {
-            txtAuthor.Clear();
+            txtAuthor.ReadOnly = true;
             txtReviewText.Clear();
             cmbCategory.SelectedIndex = -1;
             numRating.Value = 3;
             dtpDate.Value = DateTime.Now;
+            dtpDate.Enabled = false;
+            txtContact.Clear();
         }
-        
+
+        private void btnLogout_Click(object sender, EventArgs e)
+        {
+            LoginForm.CurrentUser = "";
+            LoginForm login = new LoginForm();
+            login.Show();
+
+            this.Hide();
+        }
     }
 }
